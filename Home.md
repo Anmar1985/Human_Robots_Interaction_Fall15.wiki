@@ -7,7 +7,12 @@ Creating your first project:
 3- git clone https://github.com/Anmar1985/Human_Robots_Interaction_Fall15.git   
 4- cd Human_Robots_Interaction_Fall15   
 5- make   
-6- nano helloRobot.py   
+6- python helloRobot.py   
+
+
+The robot should not stand and sit repeatedly until you stop it with CTRL+'C' .   
+You can type "nano helloRobot.py" to view the code and work you magic :)  
+   
 
 
 Then you should be able to import the api.py module no matter where it is located and it should work.   
