@@ -8,3 +8,9 @@ Creating your first project:
 4- cd NewProject   
 5- make   
 6- nano helloRobot.py   
+
+
+Then you should be able to import the api.py module no matter where it is located and it should work.   
+
+The test.py file shows how to use it. The api.py file must be in the same folder as the script you are running.
+
