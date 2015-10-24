@@ -14,6 +14,7 @@ The robot "should" stand and sit repeatedly until you stop it with CTRL+'C' .
 You can type "nano helloRobot.py" to view the code and work you magic :)  
    
 
+You may also want to check the other sample code: "nano test.py"   
 
 Then you should be able to import the api.py module no matter where it is located and it should work.   
 
