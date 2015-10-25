@@ -10,9 +10,8 @@ Creating your first project:
 6- python helloRobot.py   
 
 
-The robot "should" stand and sit repeatedly until you stop it with CTRL+'C' .   
+The robot "should" stand and sit repeatedly until you stop it with CTRL+'Z' .   
 You can type "nano helloRobot.py" to view the code and work you magic :)  
-   
 
 You may also want to check the other sample code: "nano test.py"   
 
